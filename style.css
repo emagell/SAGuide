@@ -102,3 +102,26 @@ button:hover{
     background:#f0f4f8;
     font-size:18px;
 }
+
+.card{
+    max-width:700px;
+    margin:20px auto;
+}
+
+input,
+select{
+    width:100%;
+    margin-top:5px;
+}
+
+button{
+    width:100%;
+}
+
+#doseringResultat,
+#procentResultat,
+#omregnerResultat{
+    margin-top:15px;
+    font-size:18px;
+    font-weight:bold;
+}
