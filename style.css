@@ -93,3 +93,27 @@ button:hover{
     text-align:center;
     font-size:18px;
 }
+
+.grid{
+    max-width:1200px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.grid .card{
+    text-decoration:none;
+    color:#e2e8f0;
+    transition:0.2s;
+}
+
+.grid .card:hover{
+    transform:translateY(-6px);
+    box-shadow:0 15px 35px rgba(0,0,0,0.5);
+}
+
+.grid .card p{
+    margin-top:10px;
+    line-height:1.5;
+}
