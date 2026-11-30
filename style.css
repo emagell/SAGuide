@@ -8,75 +8,125 @@ body{
     background:#0f172a;
     color:#e2e8f0;
     font-family:Segoe UI, Arial, sans-serif;
-    padding:20px;
+    min-height:100vh;
+    padding:30px 20px;
 }
 
 header{
     text-align:center;
-    margin-bottom:40px;
+    margin-bottom:50px;
 }
 
 h1{
+    font-size:4rem;
     color:#38bdf8;
-    font-size:3rem;
     margin-bottom:10px;
 }
 
-h2{
-    color:#38bdf8;
-    margin-bottom:20px;
+.undertitel{
+    color:#94a3b8;
+    font-size:1.1rem;
 }
 
-p{
-    color:#cbd5e1;
-}
+.grid{
+    max-width:1200px;
+    margin:auto;
 
-a{
-    color:#38bdf8;
-    text-decoration:none;
-}
+    display:grid;
 
-a:hover{
-    text-decoration:underline;
+    grid-template-columns:
+    repeat(auto-fit,minmax(300px,1fr));
+
+    gap:25px;
 }
 
 .card{
-    max-width:700px;
-    margin:20px auto;
+
     background:#1e293b;
-    padding:25px;
+
     border-radius:20px;
-    box-shadow:0 10px 25px rgba(0,0,0,0.4);
+
+    padding:30px;
+
+    text-decoration:none;
+
+    color:white;
+
+    transition:0.25s;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.3);
 }
+
+.card:hover{
+
+    transform:
+    translateY(-8px);
+
+    box-shadow:
+    0 20px 40px rgba(0,0,0,0.5);
+}
+
+.icon{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.card h2{
+    color:#38bdf8;
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#cbd5e1;
+    line-height:1.5;
+}
+
+/* Beregnersider */
 
 label{
     display:block;
     margin-top:15px;
     margin-bottom:5px;
-    color:#e2e8f0;
 }
 
 input,
 select{
+
     width:100%;
+
     padding:14px;
+
     background:#334155;
+
     color:white;
+
     border:1px solid #475569;
+
     border-radius:10px;
+
     font-size:16px;
 }
 
 button{
+
     width:100%;
+
     padding:14px;
+
     margin-top:20px;
+
     background:#0ea5e9;
+
     color:white;
+
     border:none;
+
     border-radius:10px;
-    font-size:16px;
+
     cursor:pointer;
+
+    font-size:16px;
 }
 
 button:hover{
@@ -86,34 +136,21 @@ button:hover{
 #doseringResultat,
 #procentResultat,
 #omregnerResultat{
+
     margin-top:20px;
+
     padding:15px;
+
     background:#334155;
+
     border-radius:10px;
+
     text-align:center;
+
     font-size:18px;
 }
 
-.grid{
-    max-width:1200px;
-    margin:auto;
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-    gap:25px;
-}
-
-.grid .card{
-    text-decoration:none;
-    color:#e2e8f0;
-    transition:0.2s;
-}
-
-.grid .card:hover{
-    transform:translateY(-6px);
-    box-shadow:0 15px 35px rgba(0,0,0,0.5);
-}
-
-.grid .card p{
-    margin-top:10px;
-    line-height:1.5;
+.card:not(.grid .card){
+    max-width:700px;
+    margin:20px auto;
 }
