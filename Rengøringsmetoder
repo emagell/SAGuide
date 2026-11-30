@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="da">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SAGuide - Rengøringsmetoder</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header>
+
+<h1>🧹 Rengøringsmetoder</h1>
+
+<p>
+Valg af metode, kemi og arbejdsgang
+</p>
+
+<br>
+
+<a href="index.html">
+⬅ Tilbage til forsiden
+</a>
+
+</header>
+
+<div class="page-card">
+
+<h2>Hvorfor bruger man forskellige rengøringsmetoder?</h2>
+
+<p>
+
+Valget af rengøringsmetode afhænger af:
+
+</p>
+
+<ul>
+<li>Hvor snavset området er</li>
+<li>Hvilken type snavs der skal fjernes</li>
+<li>Materialet der rengøres</li>
+<li>Krav til hygiejne</li>
+<li>Risiko for smitte</li>
+</ul>
+
+<p>
+
+Man vælger altid den mest skånsomme metode der kan løse opgaven.
+
+</p>
+
+</div>
+
+<div class="page-card">
+
+<h2>🧺 Tør rengøring</h2>
+
+<p>
+
+Tør rengøring udføres uden vand og kemi.
+
+Formålet er at fjerne løst støv og snavs.
+
+</p>
+
+<p>
+
+Typiske redskaber:
+
+</p>
+
+<ul>
+<li>Tørmoppe</li>
+<li>Tør mikrofiberklud</li>
+<li>Støvsuger</li>
+</ul>
+
+<p>
+
+Fordele:
+
+</p>
+
+<ul>
+<li>Ingen tørretid</li>
+<li>Skånsom mod overflader</li>
+<li>Reducerer støv</li>
+</ul>
+
+</div>
+
+<div class="page-card">
+
+<h2>💧 Fugtig rengøring</h2>
+
+<p>
+
+Fugtig rengøring udføres med en let fugtig klud eller moppe.
+
+Dette er en af de mest anvendte rengøringsmetoder.
+
+</p>
+
+<ul>
+<li>Inventar</li>
+<li>Kontorer</li>
+<li>Borde</li>
+<li>Daglig rengøring</li>
+</ul>
+
+</div>
+
+<div class="page-card">
+
+<h2>🌊 Våd rengøring</h2>
+
+<p>
+
+Våd rengøring bruges når snavset ikke kan fjernes med tør eller fugtig rengøring.
+
+</p>
+
+<ul>
+<li>Toiletter</li>
+<li>Køkkener</li>
+<li>Sanitetsområder</li>
+<li>Kraftigt tilsmudsede gulve</li>
+</ul>
+
+<p>
+
+Man skal være opmærksom på at nogle materialer ikke tåler store mængder vand.
+
+</p>
+
+</div>
+
+<div class="page-card">
+
+<h2>🫧 Skumrengøring</h2>
+
+<p>
+
+Skum bruges især på lodrette flader.
+
+</p>
+
+<p>
+
+Fordele:
+
+</p>
+
+<ul>
+<li>Længere kontakttid</li>
+<li>Bedre virkning på lodrette flader</li>
+<li>Nem at se på overfladen</li>
+</ul>
+
+<p>
+
+Skum erstatter ikke mekanisk bearbejdning hvis snavset sidder fast.
+
+</p>
+
+</div>
+
+<div class="page-card">
+
+<h2>🧽 Mekanisk bearbejdning</h2>
+
+<p>
+
+Mekanisk bearbejdning betyder at snavset løsnes fysisk.
+
+</p>
+
+<p>
+
+Eksempler:
+
+</p>
+
+<ul>
+<li>Mikrofiberklud</li>
+<li>Børste</li>
+<li>Moppe</li>
+<li>Pad</li>
+<li>Skuresvamp</li>
+</ul>
+
+<p>
+
+Mekanisk bearbejdning er ofte den vigtigste del af rengøringen.
+
+</p>
+
+</div>
+
+<div class="page-card">
+
+<h2>🦠 Desinfektion</h2>
+
+<p>
+
+Desinfektion bruges når mikroorganismer skal reduceres eller dræbes.
+
+</p>
+
+<p>
+
+Vigtigt:
+
+</p>
+
+<ul>
+<li>Man rengør først</li>
+<li>Man desinficerer bagefter</li>
+</ul>
+
+<p>
+
+Snavs kan nedsætte effekten af desinfektionsmidlet.
+
+</p>
+
+</div>
+
+<div class="page-card">
+
+<h2>🏢 Kontorer og inventar</h2>
+
+<p>
+
+Typisk metode:
+
+</p>
+
+<ul>
+<li>Tør rengøring</li>
+<li>Fugtig rengøring</li>
+<li>Mikrofiberklud</li>
+</ul>
+
+<p>
+
+Som udgangspunkt bruges mindst muligt vand og kemi.
+
+</p>
+
+</div>
+
+<div class="page-card">
+
+<h2>🚻 Toiletter og sanitetsområder</h2>
+
+<p>
+
+Typisk metode:
+
+</p>
+
+<ul>
+<li>Fugtig eller våd rengøring</li>
+<li>Sanitetsmiddel efter behov</li>
+<li>Handsker</li>
+<li>Forklæde</li>
+</ul>
+
+<p>
+
+Der arbejdes altid fra rent til urent.
+
+</p>
+
+</div>
+
+<div class="page-card">
+
+<h2>🧴 Polish</h2>
+
+<p>
+
+Polish beskytter gulvet og gør det lettere at vedligeholde.
+
+</p>
+
+<p>
+
+Før polish påføres skal gulvet være:
+
+</p>
+
+<ul>
+<li>Rent</li>
+<li>Skyldet</li>
+<li>Neutraliseret</li>
+<li>Tørt</li>
+</ul>
+
+</div>
+
+<div class="page-card">
+
+<h2>⚠️ Neutralisering</h2>
+
+<p>
+
+Efter brug af kraftig kemi eller polishfjerner skal gulvet neutraliseres.
+
+</p>
+
+<p>
+
+Hvis dette glemmes kan der opstå:
+
+</p>
+
+<ul>
+<li>Fiskeøjne</li>
+<li>Bobler</li>
+<li>Dårlig vedhæftning</li>
+<li>Ujævn polish</li>
+</ul>
+
+</div>
+
+<div class="page-card">
+
+<h2>✅ Subjektiv kontrol</h2>
+
+<p>
+
+Subjektiv kontrol sker med egne sanser.
+
+</p>
+
+<ul>
+<li>Ser området rent ud?</li>
+<li>Er der pletter?</li>
+<li>Er der striber?</li>
+</ul>
+
+</div>
+
+<div class="page-card">
+
+<h2>📏 Objektiv kontrol</h2>
+
+<p>
+
+Objektiv kontrol udføres ved hjælp af målinger eller udstyr.
+
+</p>
+
+<ul>
+<li>ATP-måling</li>
+<li>Kontroludstyr</li>
+<li>Dokumenterbare resultater</li>
+</ul>
+
+</div>
+
+<div class="page-card">
+
+<h2>🎓 Til eksamen</h2>
+
+<p>
+
+Når du forklarer en rengøringsmetode bør du altid nævne:
+
+</p>
+
+<ul>
+<li>Hvilken metode du vælger</li>
+<li>Hvorfor du vælger den</li>
+<li>Hvilken kemi der anvendes</li>
+<li>Hvilke værnemidler der anvendes</li>
+<li>Hvordan resultatet kontrolleres</li>
+</ul>
+
+<p>
+
+Et stærkt fagligt svar begrunder altid valget af metode.
+
+</p>
+
+</div>
+
+</body>
+</html>
