@@ -1,32 +1,38 @@
 *{
+    margin:0;
+    padding:0;
     box-sizing:border-box;
 }
 
 body{
+    background:#0f172a;
+    color:#e2e8f0;
     font-family:Segoe UI, Arial, sans-serif;
-    background:#f4f7fb;
-    margin:0;
-    padding:20px;
-    color:#333;
+    padding:30px 15px;
 }
 
 header{
     text-align:center;
-    margin-bottom:30px;
+    margin-bottom:40px;
 }
 
 h1{
-    color:#0078d7;
+    color:#38bdf8;
+    font-size:3rem;
     margin-bottom:10px;
 }
 
 h2{
-    margin-top:0;
-    color:#0078d7;
+    color:#38bdf8;
+    margin-bottom:20px;
+}
+
+p{
+    color:#cbd5e1;
 }
 
 a{
-    color:#0078d7;
+    color:#38bdf8;
     text-decoration:none;
 }
 
@@ -34,94 +40,57 @@ a:hover{
     text-decoration:underline;
 }
 
-.grid{
-    display:grid;
-    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-}
-
 .card{
-    background:white;
+    max-width:700px;
+    margin:25px auto;
+    background:#1e293b;
     padding:25px;
-    border-radius:15px;
-    box-shadow:0 4px 12px rgba(0,0,0,0.08);
-    transition:0.2s;
-    margin-bottom:20px;
-}
-
-.card:hover{
-    transform:translateY(-3px);
-    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.35);
 }
 
 label{
     display:block;
-    font-weight:bold;
     margin-top:15px;
     margin-bottom:5px;
-}
-
-input{
-    width:100%;
-    padding:12px;
-    border:1px solid #ccc;
-    border-radius:8px;
-    font-size:16px;
-}
-
-select{
-    width:100%;
-    padding:12px;
-    border:1px solid #ccc;
-    border-radius:8px;
-    font-size:16px;
-}
-
-button{
-    width:100%;
-    margin-top:20px;
-    padding:14px;
-    border:none;
-    border-radius:8px;
-    background:#0078d7;
-    color:white;
-    font-size:16px;
-    cursor:pointer;
-}
-
-button:hover{
-    background:#005ea8;
-}
-
-#doseringResultat,
-#procentResultat,
-#omregnerResultat{
-    margin-top:15px;
-    padding:15px;
-    border-radius:8px;
-    background:#f0f4f8;
-    font-size:18px;
-}
-
-.card{
-    max-width:700px;
-    margin:20px auto;
+    font-weight:bold;
 }
 
 input,
 select{
     width:100%;
-    margin-top:5px;
+    padding:14px;
+    border:none;
+    border-radius:10px;
+    background:#334155;
+    color:white;
+    font-size:16px;
 }
 
 button{
     width:100%;
+    padding:15px;
+    margin-top:20px;
+    border:none;
+    border-radius:10px;
+    background:#0ea5e9;
+    color:white;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0284c7;
 }
 
 #doseringResultat,
 #procentResultat,
 #omregnerResultat{
-    margin-top:15px;
-    font-size:18px;
-    font-weight:bold;
+    margin-top:20px;
+    background:#334155;
+    padding:15px;
+    border-radius:10px;
+    text-align:center;
+    font-size:20px;
 }
