@@ -277,13 +277,13 @@ question.options.forEach(
 (option, optionIndex) => {
 
 optionsHTML += `
-<label>
+<label class="answer-option">
 <input
 type="radio"
 name="q${index}"
 value="${optionIndex}"
 >
-${option}
+<span>${option}</span>
 </label>
 `;
 
