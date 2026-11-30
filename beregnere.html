@@ -3,91 +3,112 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Beregnere</title>
+<title>SAGuide - Beregnere</title>
+
 <link rel="stylesheet" href="style.css">
+
 </head>
 <body>
 
 <header>
-    <h1>📊 Beregnere</h1>
-    <p>Doserings- og omregningsværktøjer</p>
-</header>
+
+<h1>📊 Beregnere</h1>
 
 <p>
-    <a href="index.html">⬅ Tilbage til forsiden</a>
+Doserings- og omregningsværktøjer
 </p>
 
+<br>
+
+<a href="index.html">
+⬅ Tilbage til forsiden
+</a>
+
+</header>
+
 <div class="card">
 
-    <h2>Doseringsberegner</h2>
+<h2>Doseringsberegner</h2>
 
-    <label>Mængde middel</label>
-    <input type="number" id="middel">
+<label>Mængde middel</label>
+<input type="number" id="middel">
 
-    <label>Enhed</label>
-    <select id="middelEnhed">
-        <option value="ml">Milliliter (ml)</option>
-        <option value="dl">Deciliter (dl)</option>
-    </select>
+<label>Enhed</label>
+<select id="middelEnhed">
+<option value="ml">Milliliter (ml)</option>
+<option value="dl">Deciliter (dl)</option>
+</select>
 
-    <label>Til hvor mange liter vand?</label>
-    <input type="number" id="literOriginal">
+<label>Til hvor mange liter vand?</label>
+<input type="number" id="literOriginal">
 
-    <label>Hvor mange liter vand har du?</label>
-    <input type="number" id="literNy">
+<label>Hvor mange liter vand har du?</label>
+<input type="number" id="literNy">
 
-    <button onclick="beregnDosering()">
-        Beregn dosering
-    </button>
+<button onclick="beregnDosering()">
+Beregn dosering
+</button>
 
-    <div id="doseringResultat"></div>
+<div id="doseringResultat">
+
+Resultatet vises her
+
+</div>
 
 </div>
 
 <div class="card">
 
-    <h2>Procentdosering</h2>
+<h2>Procentdosering</h2>
 
-    <label>Procent (%)</label>
-    <input type="number" id="procent">
+<label>Procent (%)</label>
+<input type="number" id="procent">
 
-    <label>Liter vand</label>
-    <input type="number" id="literProcent">
+<label>Liter vand</label>
+<input type="number" id="literProcent">
 
-    <button onclick="beregnProcent()">
-        Beregn procent
-    </button>
+<button onclick="beregnProcent()">
+Beregn procent
+</button>
 
-    <div id="procentResultat"></div>
+<div id="procentResultat">
+
+Resultatet vises her
+
+</div>
 
 </div>
 
 <div class="card">
 
-    <h2>ML / DL / Liter omregner</h2>
+<h2>ML / DL / Liter omregner</h2>
 
-    <label>Værdi</label>
-    <input type="number" id="værdi">
+<label>Værdi</label>
+<input type="number" id="værdi">
 
-    <label>Fra</label>
-    <select id="fra">
-        <option value="ml">ml</option>
-        <option value="dl">dl</option>
-        <option value="l">liter</option>
-    </select>
+<label>Fra</label>
+<select id="fra">
+<option value="ml">Milliliter</option>
+<option value="dl">Deciliter</option>
+<option value="l">Liter</option>
+</select>
 
-    <label>Til</label>
-    <select id="til">
-        <option value="ml">ml</option>
-        <option value="dl">dl</option>
-        <option value="l">liter</option>
-    </select>
+<label>Til</label>
+<select id="til">
+<option value="ml">Milliliter</option>
+<option value="dl">Deciliter</option>
+<option value="l">Liter</option>
+</select>
 
-    <button onclick="omregn()">
-        Omregn
-    </button>
+<button onclick="omregn()">
+Omregn
+</button>
 
-    <div id="omregnerResultat"></div>
+<div id="omregnerResultat">
+
+Resultatet vises her
+
+</div>
 
 </div>
 
